@@ -1,8 +1,8 @@
 GNU Hyperbole (pronounced Hi-per-bo-lee) is an open, efficient, and programmable hypertextual information management and outliner system.
 
-The project page is http://savannah.gnu.org/projects/hyperbole/.  Major new public releases started in 2016 with version 6.0.1.
+The project page is https://savannah.gnu.org/projects/hyperbole/.  Major new public releases started in 2016 with version 6.0.1 and now as of 2024, the latest release is 8.0.2pre with many exciting new features (see https://git.savannah.gnu.org/cgit/hyperbole.git/tree/HY-NEWS).
 
-Hyperbole has the following features:
+At a high level, Hyperbole has the following features:
  
 * Info Management: an interactive, unstructured textual information management interface.
 * HyControl: the fastest and easiest-to-use window and frame control. 
