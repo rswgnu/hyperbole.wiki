@@ -1,4 +1,4 @@
-GNU Hyperbole (pronounced Hi-per-bo-lee) is an open, efficient, and programmable hypertextual information management and outliner system.
+GNU Hyperbole (pronounced Hi-per-bo-lee) is an open, efficient, and programmable hypertextual information management and outliner system that is fully complementary to and compatible with Org mode.
 
 The project page is https://savannah.gnu.org/projects/hyperbole/.  Major new public releases started in 2016 with version 6.0.1 and now as of 2024, the latest release is version 9 with many exciting new features (see https://raw.githubusercontent.com/rswgnu/hyperbole/master/HY-NEWS).
 
