@@ -4,3 +4,5 @@
 
 - [Hyperbole Manual](https://rswgnu.github.io/hyperbole/)
 
+- [Hyperbole Working Documents with Muse.ai](https://muse.ai/s/hyperbole-wiki-mg6xuxzxuxkdzrxg/OGkBxYFgrHCqlQlw5zEcVEzU03X66fGRXU_029TkaIk)
+
